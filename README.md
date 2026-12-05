@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Dharanish K | **Reg. No.:** | 26018164 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |4/12/2026 | **Batch / Section:** | |
 
 ---
 
@@ -53,33 +53,28 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 ## CIRCUIT DIAGRAMS
 
 ### A. KVL circuit diagram
+<img width="1280" height="1056" alt="cir 1 1" src="https://github.com/user-attachments/assets/4ee2c262-7af2-4299-9e9e-f03223df443f" />
 
-*[ Insert the KVL circuit diagram here ]*
 
-**Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
+<img width="1280" height="1111" alt="cir 1 2" src="https://github.com/user-attachments/assets/4cb3c044-732b-4670-97f3-e98e4aeccc58" />
 
-*[ Insert the KCL circuit diagram here ]*
-
-**Figure 2:** KCL verification circuit
 
 ## SIMULATION USING PROTEUS
 
 Build the KVL and KCL circuits in Proteus using the same resistor values and supply voltage as the hardware circuit. Place DC voltmeters and DC ammeters from the Virtual Instruments mode, run the simulation, and paste a screenshot showing the meter readings for each circuit.
 
 ### A. KVL simulation
+<img width="1420" height="577" alt="Screenshot 2026-12-05 214617" src="https://github.com/user-attachments/assets/a1b3b95f-bddd-4c87-b8a1-c977d689dcab" />
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
 
-**Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
+<img width="1487" height="820" alt="Screenshot 2026-12-05 213749" src="https://github.com/user-attachments/assets/b2db64ba-2b9d-42f3-bd34-1708667a9688" />
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
 
-**Figure 4:** Proteus simulation of KCL circuit
-
+*
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
