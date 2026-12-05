@@ -83,40 +83,27 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
+<img width="1280" height="422" alt="tab 1 1" src="https://github.com/user-attachments/assets/dc2bc52b-7ed5-470e-bab2-6b7b32610407" />
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+
 
 ### B. KCL – Current measurements
+<img width="1280" height="481" alt="tab 1 2" src="https://github.com/user-attachments/assets/600265b2-6e05-4a6b-a07a-69777f016ebb" />
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
 
 ## CALCULATIONS
 
 ### A. KVL
+<img width="1280" height="700" alt="cal 1 1 1" src="https://github.com/user-attachments/assets/9e3889b2-9a67-408c-b21b-b2d1312bcd09" />
+<img width="1280" height="506" alt="cal 1 1 2" src="https://github.com/user-attachments/assets/ebf27828-b8ef-44e3-ae1a-5023dee752ad" />
 
-According to KVL, **Vs = VR1 + VR2 + VR3**.
 
-Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
-
-*[ Paste the KVL calculation screenshot here ]*
-
-**Figure 5:** KVL calculation
 
 ### B. KCL
+<img width="1280" height="1198" alt="cal 1 2 1" src="https://github.com/user-attachments/assets/be7338de-8e52-4105-965d-4443711b08bc" />
+<img width="1280" height="876" alt="cal 1 2 2" src="https://github.com/user-attachments/assets/8cd40ddd-9a83-4f80-9894-5f8305d87ddb" />
 
-According to KCL, **It = I1 + I2 + I3**.
 
-Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
-
-*[ Paste the KCL calculation screenshot here ]*
-
-**Figure 6:** KCL calculation
 
 ## RESULT
 
